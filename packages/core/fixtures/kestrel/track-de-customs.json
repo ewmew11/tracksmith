@@ -1,0 +1,59 @@
+{
+  "data": [
+    {
+      "tracking_id": "KF4410057720",
+      "checkpoints": [
+        {
+          "stage": "LINEHAUL",
+          "detail": "DEPARTED",
+          "local_time": "2026-03-10 02:15",
+          "place": { "city": "Bangkok", "country_iso3": "THA" },
+          "message": "Departed origin facility"
+        },
+        {
+          "stage": "COLLECTED",
+          "detail": "PICKUP",
+          "local_time": "2026-03-09 16:30",
+          "place": { "city": "Bangkok", "country_iso3": "THA" },
+          "message": "Collected from merchant"
+        },
+        {
+          "stage": "INFO_RECEIVED",
+          "detail": "EDI",
+          "local_time": "2026-03-09 10:00",
+          "place": { "city": "Bangkok", "country_iso3": "THA" },
+          "message": "Order information received"
+        },
+        {
+          "stage": "ADVISORY",
+          "detail": "WEATHER",
+          "local_time": "2026-03-10 09:00",
+          "place": { "city": "Bangkok", "country_iso3": "THA" },
+          "message": "Flight delayed by weather"
+        },
+        {
+          "stage": "LINEHAUL",
+          "detail": "ARRIVED",
+          "local_time": "2026-03-11 06:40",
+          "place": { "city": "Frankfurt", "country_iso3": "DEU" },
+          "message": "Arrived at import gateway"
+        },
+        {
+          "stage": "CLEARANCE",
+          "detail": "INSPECTION",
+          "local_time": "2026-03-11 10:25",
+          "place": { "city": "Frankfurt", "country_iso3": "DEU" },
+          "message": "Selected for customs inspection"
+        },
+        {
+          "stage": "CLEARANCE",
+          "detail": "INSPECTION",
+          "local_time": "2026-03-11 10:25",
+          "place": { "city": "Frankfurt", "country_iso3": "DEU" },
+          "message": "Selected for customs inspection by Zoll"
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

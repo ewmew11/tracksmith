@@ -1,0 +1,32 @@
+{
+  "notification_id": "ntf_01JN6Q4X2W8M3T",
+  "sent_at": "2026-03-03T01:05:12+07:00",
+  "parcels": [
+    {
+      "awb": "AP7001234567TH",
+      "events": [
+        {
+          "event_id": "evt_9f2c01",
+          "code": "MAN",
+          "ts": "2026-03-02T10:15:00+07:00",
+          "facility": { "name": "Customer portal", "city": "Bangkok", "country": "TH" },
+          "remark": "Shipment information received"
+        },
+        {
+          "event_id": "evt_9f2c02",
+          "code": "ACP",
+          "ts": "2026-03-02T16:40:00+07:00",
+          "facility": { "name": "Lat Krabang PUDO", "city": "Bangkok", "country": "TH" },
+          "remark": "Picked up from shipper"
+        },
+        {
+          "event_id": "evt_9f2c03",
+          "code": "DEP",
+          "ts": "2026-03-03T00:55:00+07:00",
+          "facility": { "name": "BKK Gateway", "city": "Bangkok", "country": "TH" },
+          "remark": "Departed origin gateway"
+        }
+      ]
+    }
+  ]
+}

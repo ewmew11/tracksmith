@@ -1,0 +1,73 @@
+{
+  "data": [
+    {
+      "tracking_id": "KF4410023391",
+      "checkpoints": [
+        {
+          "stage": "INFO_RECEIVED",
+          "detail": "EDI",
+          "local_time": "2026-03-04 11:02",
+          "place": { "city": "Bangkok", "country_iso3": "THA" },
+          "message": "Order information received"
+        },
+        {
+          "stage": "COLLECTED",
+          "detail": "PICKUP",
+          "local_time": "2026-03-04 17:45",
+          "place": { "city": "Bangkok", "country_iso3": "THA" },
+          "message": "Collected from merchant"
+        },
+        {
+          "stage": "LINEHAUL",
+          "detail": "DEPARTED",
+          "local_time": "2026-03-05 23:30",
+          "place": { "city": "Bangkok", "country_iso3": "THA" },
+          "message": "Departed origin facility"
+        },
+        {
+          "stage": "LINEHAUL",
+          "detail": "ARRIVED",
+          "local_time": "2026-03-06 19:05",
+          "place": { "city": "Los Angeles", "country_iso3": "USA" },
+          "message": "Arrived at import gateway"
+        },
+        {
+          "stage": "CLEARANCE",
+          "detail": "CLEARED",
+          "local_time": "2026-03-08 01:30",
+          "place": { "city": "Los Angeles", "country_iso3": "USA" },
+          "message": "Import clearance completed"
+        },
+        {
+          "stage": "LINEHAUL",
+          "detail": "DEPARTED",
+          "local_time": "2026-03-08 03:10",
+          "place": { "city": "Los Angeles", "country_iso3": "USA" },
+          "message": "Departed import gateway"
+        },
+        {
+          "stage": "LAST_MILE",
+          "detail": "SORTED",
+          "local_time": "2026-03-10 06:20",
+          "place": { "city": "Naperville", "country_iso3": "USA" },
+          "message": "Arrived at delivery partner"
+        },
+        {
+          "stage": "LAST_MILE",
+          "detail": "WITH_COURIER",
+          "local_time": "2026-03-10 08:05",
+          "place": { "city": "Naperville", "country_iso3": "USA" },
+          "message": "With courier for delivery"
+        },
+        {
+          "stage": "COMPLETE",
+          "detail": "LEFT_SAFE",
+          "local_time": "2026-03-10 14:48",
+          "place": { "city": "Naperville", "country_iso3": "USA" },
+          "message": "Delivered, left at front door"
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

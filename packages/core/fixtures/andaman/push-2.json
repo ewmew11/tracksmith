@@ -1,0 +1,60 @@
+{
+  "notification_id": "ntf_01JN9B7K5C1R0V",
+  "sent_at": "2026-03-06T11:47:03+09:00",
+  "parcels": [
+    {
+      "awb": "AP7001234567TH",
+      "events": [
+        {
+          "event_id": "evt_9f2c03",
+          "code": "DEP",
+          "ts": "2026-03-03T00:55:00+07:00",
+          "facility": { "name": "BKK Gateway", "city": "Bangkok", "country": "TH" },
+          "remark": "Departed origin gateway (resent)"
+        },
+        {
+          "event_id": "evt_9f2c09",
+          "code": "DLV",
+          "ts": "2026-03-06T11:42:00+09:00",
+          "facility": { "name": "Setagaya DC", "city": "Tokyo", "country": "JP" },
+          "remark": "Delivered, signed by K. SATO"
+        },
+        {
+          "event_id": "evt_9f2c04",
+          "code": "ARR",
+          "ts": "2026-03-03T08:20:00+09:00",
+          "facility": { "name": "NRT Gateway", "city": "Narita", "country": "JP" },
+          "remark": "Arrived at destination gateway"
+        },
+        {
+          "event_id": "evt_9f2c05",
+          "code": "CUS-H",
+          "ts": "2026-03-03T13:05:00+09:00",
+          "facility": { "name": "NRT Customs", "city": "Narita", "country": "JP" },
+          "remark": "Held by customs: commercial invoice required"
+        },
+        {
+          "event_id": "evt_9f2c06",
+          "code": "CUS-R",
+          "ts": "2026-03-05T09:30:00+09:00",
+          "facility": { "name": "NRT Customs", "city": "Narita", "country": "JP" },
+          "remark": "Released by customs"
+        },
+        {
+          "event_id": "evt_9f2c08",
+          "code": "OFD",
+          "ts": "2026-03-06T08:10:00+09:00",
+          "facility": { "name": "Setagaya DC", "city": "Tokyo", "country": "JP" },
+          "remark": "Out for delivery"
+        },
+        {
+          "event_id": "evt_9f2c07",
+          "code": "TRF",
+          "ts": "2026-03-05T21:15:00+09:00",
+          "facility": { "name": "Setagaya DC", "city": "Tokyo", "country": "JP" },
+          "remark": "Arrived at delivery station"
+        }
+      ]
+    }
+  ]
+}
