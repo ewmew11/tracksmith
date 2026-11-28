@@ -1,0 +1,25 @@
+{
+  "name": "tracksmith",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "bun run scripts/dev.ts",
+    "typecheck": "tsc -p packages/core && tsc -p apps/api && tsc -p apps/web",
+    "lint": "biome check .",
+    "format": "biome check --write .",
+    "test": "bun run test:core && bun run test:api",
+    "test:core": "bun test --cwd packages/core",
+    "test:api": "bun test --cwd apps/api",
+    "test:e2e": "bun run --cwd apps/web test:e2e",
+    "screenshots": "bun run scripts/screenshots.ts"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.9",
+    "@types/bun": "1.4.5",
+    "typescript": "7.0.2"
+  }
+}
