@@ -1,0 +1,16 @@
+{
+  "name": "@tracksmith/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "bun run src/main.ts",
+    "migrate": "bun run src/db/migrate.ts",
+    "seed": "bun run src/dev/seed.ts"
+  },
+  "dependencies": {
+    "@tracksmith/core": "workspace:*",
+    "hono": "4.13.23",
+    "postgres": "4.1.1"
+  }
+}
