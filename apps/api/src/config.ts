@@ -26,7 +26,7 @@ function num(name: string, fallback: number): number {
 export function loadConfig(env = process.env): Config {
   const databaseUrl = env.DATABASE_URL;
   if (!databaseUrl) throw new Error("DATABASE_URL is required");
-  const port = num("PORT", 4000);
+  const port = num("PORT", 4310);
   return {
     databaseUrl,
     port,
